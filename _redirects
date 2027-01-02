@@ -1,0 +1,6 @@
+/api/* https://yashgandhi.app/zosh/api/:splat 302
+/fonts/* https://yashgandhi.app/zosh/fonts/:splat 302
+/markets/* https://yashgandhi.app/zosh/markets/:splat 302
+/og/* https://yashgandhi.app/zosh/og/:splat 302
+/stock/* https://yashgandhi.app/zosh/stock/:splat 302
+/tools/* https://yashgandhi.app/zosh/tools/:splat 302
